@@ -1,0 +1,25 @@
+body {
+  background: #f5f5f5;
+}
+
+.category-card {
+  transition: .4s;
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+}
+
+.card {
+  transition: .4s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.carousel-caption {
+  background: rgba(0,0,0,.5);
+  border-radius: 15px;
+  padding: 20px;
+}
